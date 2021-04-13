@@ -11,8 +11,11 @@ Make sure you to the correct java version!
 There are always two `jar` Files in each release:
 
 * dimensionfinder-VERSION-all.jar for java > 15
-* dimensionfinder-VERSION-java8-all.jar for java > 8 Use the first one (java 15) unless you get an exception like this:
-  <br>
+* dimensionfinder-VERSION-java8-all.jar for java > 8
+
+<br>
+Use the first one (java 15) unless you get an exception like this:
+<br>
 
 ```text
 Exception in thread "main" java.lang.UnsupportedClassVersionError:
